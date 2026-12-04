@@ -1,6 +1,6 @@
 # CLAUDE.md – Arbeitsanweisung für VoidAlert
 
-Du baust das WoW-Addon **VoidAlert** (Retail 12.1.0, Interface `120100`). Die fachliche Beschreibung steht in `SPEC.md`. Lies sie vollständig, bevor du Code schreibst.
+Du baust das WoW-Addon **VoidAlert** (Retail 12.1.7, Interface `120107`). Die fachliche Beschreibung steht in `SPEC.md`. Lies sie vollständig, bevor du Code schreibst.
 
 ## Rollen
 

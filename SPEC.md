@@ -1,6 +1,6 @@
 # VoidAlert – Spezifikation v1.1
 
-Stand: 02.10.2026 · WoW Retail 12.1.0 (Interface `120100`)
+Stand: 02.10.2026 · WoW Retail 12.1.7 (Interface `120107`)
 
 ## 1. Ziel
 
@@ -81,7 +81,7 @@ Wie DotRange: Ringpuffer in `VoidAlertDebugLog`, max. 5000 Einträge, Secret Val
 
 - Kein Frame auf dem Bildschirm, kein Bearbeitungsmodus nötig
 - Bibliotheken per `.pkgmeta`: LibStub, CallbackHandler-1.0, AceDB-3.0, AceDBOptions-3.0, AceGUI-3.0, AceConfig-3.0, LibSharedMedia-3.0 (Quellen wie OwnDPS)
-- TOC: `## Interface: 120100`, `## Version: @project-version@`, `## SavedVariables: VoidAlertDB, VoidAlertDebugLog`
+- TOC: `## Interface: 120107`, `## Version: @project-version@`, `## SavedVariables: VoidAlertDB, VoidAlertDebugLog`
 - `sounds/` gehört ins Paket, `docs/` nicht
 
 ## 8. Veröffentlichung
